@@ -1,0 +1,21 @@
+# Secrets: NEVER upload (the API key lives here)
+.env
+*.env
+# Local data and environments
+*.db
+.venv/
+.venv_py314_backup/
+venv/
+backups/
+# Python / test caches
+__pycache__/
+*.pyc
+.pytest_cache/
+# Editor / tool settings
+.claude/
+.vscode/
+.DS_Store
+goal_assistant/voices/
+goal_assistant/speech/
+# The code zip is for the Canvas upload only; the repository itself is the code
+final_report/Goal_Assistant_code.zip

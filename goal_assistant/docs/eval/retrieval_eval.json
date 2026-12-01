@@ -1,0 +1,231 @@
+{
+ "strategy_sweep": [
+  {
+   "cutoff": 0.0,
+   "hit_at_3": 0.967,
+   "hit_at_3_retrieval_only": 0.967,
+   "precision": 0.433,
+   "fallback_rate": 0.0
+  },
+  {
+   "cutoff": 0.2,
+   "hit_at_3": 0.933,
+   "hit_at_3_retrieval_only": 0.7,
+   "precision": 0.522,
+   "fallback_rate": 0.3
+  },
+  {
+   "cutoff": 0.25,
+   "hit_at_3": 0.867,
+   "hit_at_3_retrieval_only": 0.4,
+   "precision": 0.481,
+   "fallback_rate": 0.533
+  },
+  {
+   "cutoff": 0.3,
+   "hit_at_3": 0.833,
+   "hit_at_3_retrieval_only": 0.267,
+   "precision": 0.474,
+   "fallback_rate": 0.667
+  },
+  {
+   "cutoff": 0.35,
+   "hit_at_3": 0.9,
+   "hit_at_3_retrieval_only": 0.233,
+   "precision": 0.8,
+   "fallback_rate": 0.767
+  },
+  {
+   "cutoff": 0.4,
+   "hit_at_3": 0.833,
+   "hit_at_3_retrieval_only": 0.1,
+   "precision": 1.0,
+   "fallback_rate": 0.9
+  },
+  {
+   "cutoff": 0.45,
+   "hit_at_3": 0.833,
+   "hit_at_3_retrieval_only": 0.067,
+   "precision": 1.0,
+   "fallback_rate": 0.933
+  },
+  {
+   "cutoff": 0.5,
+   "hit_at_3": 0.833,
+   "hit_at_3_retrieval_only": 0.033,
+   "precision": 1.0,
+   "fallback_rate": 0.967
+  },
+  {
+   "cutoff": 0.55,
+   "hit_at_3": 0.833,
+   "hit_at_3_retrieval_only": 0.033,
+   "precision": 1.0,
+   "fallback_rate": 0.967
+  },
+  {
+   "cutoff": 0.6,
+   "hit_at_3": 0.833,
+   "hit_at_3_retrieval_only": 0.033,
+   "precision": 1.0,
+   "fallback_rate": 0.967
+  },
+  {
+   "cutoff": 0.65,
+   "hit_at_3": 0.833,
+   "hit_at_3_retrieval_only": 0.0,
+   "precision": null,
+   "fallback_rate": 1.0
+  },
+  {
+   "cutoff": 0.7,
+   "hit_at_3": 0.833,
+   "hit_at_3_retrieval_only": 0.0,
+   "precision": null,
+   "fallback_rate": 1.0
+  }
+ ],
+ "history_sweep": [
+  {
+   "cutoff": 0.0,
+   "precision": 0.359,
+   "recall": 1.0,
+   "f1": 0.528,
+   "no_match_cases_correct": "0/5"
+  },
+  {
+   "cutoff": 0.2,
+   "precision": 0.455,
+   "recall": 0.979,
+   "f1": 0.622,
+   "no_match_cases_correct": "0/5"
+  },
+  {
+   "cutoff": 0.25,
+   "precision": 0.597,
+   "recall": 0.979,
+   "f1": 0.742,
+   "no_match_cases_correct": "3/5"
+  },
+  {
+   "cutoff": 0.3,
+   "precision": 0.78,
+   "recall": 0.979,
+   "f1": 0.868,
+   "no_match_cases_correct": "5/5"
+  },
+  {
+   "cutoff": 0.35,
+   "precision": 0.846,
+   "recall": 0.936,
+   "f1": 0.889,
+   "no_match_cases_correct": "5/5"
+  },
+  {
+   "cutoff": 0.4,
+   "precision": 0.875,
+   "recall": 0.894,
+   "f1": 0.884,
+   "no_match_cases_correct": "5/5"
+  },
+  {
+   "cutoff": 0.45,
+   "precision": 0.976,
+   "recall": 0.851,
+   "f1": 0.909,
+   "no_match_cases_correct": "5/5"
+  },
+  {
+   "cutoff": 0.5,
+   "precision": 0.971,
+   "recall": 0.702,
+   "f1": 0.815,
+   "no_match_cases_correct": "5/5"
+  },
+  {
+   "cutoff": 0.55,
+   "precision": 1.0,
+   "recall": 0.638,
+   "f1": 0.779,
+   "no_match_cases_correct": "5/5"
+  },
+  {
+   "cutoff": 0.6,
+   "precision": 1.0,
+   "recall": 0.532,
+   "f1": 0.694,
+   "no_match_cases_correct": "5/5"
+  },
+  {
+   "cutoff": 0.65,
+   "precision": 1.0,
+   "recall": 0.404,
+   "f1": 0.576,
+   "no_match_cases_correct": "5/5"
+  },
+  {
+   "cutoff": 0.7,
+   "precision": 1.0,
+   "recall": 0.255,
+   "f1": 0.407,
+   "no_match_cases_correct": "5/5"
+  }
+ ],
+ "chosen": {
+  "strategy_cutoff": {
+   "cutoff": 0.0,
+   "hit_at_3": 0.967,
+   "hit_at_3_retrieval_only": 0.967,
+   "precision": 0.433,
+   "fallback_rate": 0.0
+  },
+  "strategy_best_in_0.3_0.7": {
+   "cutoff": 0.35,
+   "hit_at_3": 0.9,
+   "hit_at_3_retrieval_only": 0.233,
+   "precision": 0.8,
+   "fallback_rate": 0.767
+  },
+  "history_cutoff": {
+   "cutoff": 0.45,
+   "precision": 0.976,
+   "recall": 0.851,
+   "f1": 0.909,
+   "no_match_cases_correct": "5/5"
+  }
+ },
+ "at_3_1_cutoff_0.5": {
+  "strategy": {
+   "cutoff": 0.5,
+   "hit_at_3": 0.833,
+   "hit_at_3_retrieval_only": 0.033,
+   "precision": 1.0,
+   "fallback_rate": 0.967
+  },
+  "history": {
+   "cutoff": 0.5,
+   "precision": 0.971,
+   "recall": 0.702,
+   "f1": 0.815,
+   "no_match_cases_correct": "5/5"
+  }
+ },
+ "estimates": {
+  "cutoff": 0.45,
+  "tasks_measured": 63,
+  "mean_error": {
+   "own": 0.418,
+   "same_title": 0.211,
+   "retrieval": 0.079
+  },
+  "within_25pct": {
+   "own": "4/63",
+   "same_title": "42/63",
+   "retrieval": "62/63"
+  },
+  "history_used": {
+   "same_title": "39/63",
+   "retrieval": "63/63"
+  }
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "assumptions": "see the docstring of app/simulate_weeks.py",
+ "runs": [
+  {
+   "behaviour_model": {
+    "easy": {
+     "time_big": 0.35,
+     "unclear": 0.3,
+     "conflict_days": 2,
+     "blocked_days": 3
+    }
+   },
+   "baseline": {
+    "arm": "baseline",
+    "tasks": 90,
+    "deferred_tasks": 33,
+    "deferred_done_within_7_days": 0.939,
+    "repeat_deferrals_per_deferred_task": 2.85,
+    "all_tasks_done": 0.978,
+    "planned_vs_actual_error": 0.198,
+    "max_planning_seconds": 0.001,
+    "suggestion_acceptance": "not measurable (every plan accepted by design)"
+   },
+   "tot_plus_retrieval": {
+    "arm": "tot",
+    "tasks": 90,
+    "deferred_tasks": 39,
+    "deferred_done_within_7_days": 0.744,
+    "repeat_deferrals_per_deferred_task": 2.51,
+    "all_tasks_done": 0.978,
+    "planned_vs_actual_error": 0.262,
+    "max_planning_seconds": 3.253,
+    "suggestion_acceptance": "not measurable (every plan accepted by design)"
+   },
+   "gain_percentage_points": -19.5,
+   "repeat_deferrals_change": -0.34,
+   "target_points": 15,
+   "met": false
+  },
+  {
+   "behaviour_model": {
+    "persistent": {
+     "time_big": 0.25,
+     "unclear": 0.1,
+     "conflict_days": 4,
+     "blocked_days": 5
+    }
+   },
+   "baseline": {
+    "arm": "baseline",
+    "tasks": 90,
+    "deferred_tasks": 35,
+    "deferred_done_within_7_days": 0.857,
+    "repeat_deferrals_per_deferred_task": 4.37,
+    "all_tasks_done": 0.922,
+    "planned_vs_actual_error": 0.2,
+    "max_planning_seconds": 0.001,
+    "suggestion_acceptance": "not measurable (every plan accepted by design)"
+   },
+   "tot_plus_retrieval": {
+    "arm": "tot",
+    "tasks": 90,
+    "deferred_tasks": 44,
+    "deferred_done_within_7_days": 0.886,
+    "repeat_deferrals_per_deferred_task": 2.57,
+    "all_tasks_done": 0.978,
+    "planned_vs_actual_error": 0.356,
+    "max_planning_seconds": 2.411,
+    "suggestion_acceptance": "not measurable (every plan accepted by design)"
+   },
+   "gain_percentage_points": 2.9,
+   "repeat_deferrals_change": -1.8,
+   "target_points": 15,
+   "met": false
+  }
+ ]
+}
