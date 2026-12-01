@@ -16,7 +16,6 @@ Goal Assistant turns each person's goals into daily tasks and runs the daily loo
 | What | Where |
 |---|---|
 | Final technical report (PDF) | [`final_report/Final_Report_Goal_Assistant.pdf`](final_report/Final_Report_Goal_Assistant.pdf) |
-| Presentation slides | [`final_report/Goal_Assistant_Slides.pdf`](final_report/Goal_Assistant_Slides.pdf) and [`speaker notes`](final_report/Goal_Assistant_Speaker_Notes.pdf) |
 | Application code, tests, evaluation results | [`goal_assistant/`](goal_assistant/) (see [`goal_assistant/README.md`](goal_assistant/README.md)) |
 | Full design and build history | [`goal_assistant/docs/BUILD_LOG.md`](goal_assistant/docs/BUILD_LOG.md) |
 | Saved evaluation results | [`goal_assistant/docs/eval/`](goal_assistant/docs/eval/) |
