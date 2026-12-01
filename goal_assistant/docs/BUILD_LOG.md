@@ -591,9 +591,8 @@ Database tables:
 - 10 tests (3 isolation).
 
 ### Final submission aligned to the rubric (build step 38, 29 Nov)
-- **Why:** the user shared the official rubric. Checking the 27 Nov submission against it found three gaps: no public GitHub repository, rubric items without their own report section, and no repo reference in the slides or video plan.
+- **Why:** the user shared the official rubric. Checking the 27 Nov submission against it found two gaps: no public GitHub repository and rubric items without their own report section.
 - **Report:** restructured into 17 sections plus Appendix A (16 PDF pages, about 6,700 words). New sections: 2 System goal, scope and constraints (with what is autonomous and what needs a person); a design-decision table in 3; "one day in the system" in 5; 6 Implementation approach; 11 Evaluation criteria; strengths and limitations of the evaluation in 12; Reliability in 13; 15 How the design evolved (checkpoint table, model choice, TA feedback, deviations); and Appendix A with the repository and an offline review path. No result numbers changed.
-- **Slides:** 19 slides (new: goal and scope, implementation stack, evaluation criteria, design evolution, repository). The repo link is on slides 1 and 19. `final_report/DEMO_VIDEO_GUIDE.md` now has a 9-minute timed plan that says the link at the start and end.
 - **Repository:** git initialised at the project root, with a top-level `README.md` (overview, where to look, offline quick start). `.gitignore` excludes `.env`, databases, voices, backups and the Canvas code zip. Scanned for keys and personal paths: none found. A copy of exactly the files to be committed passed 855 tests and `app.demo_run --offline`.
 ---
 

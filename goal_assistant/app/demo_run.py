@@ -1,4 +1,4 @@
-"""Play the demo (BUILD_LOG section 6) step by step, for recording a video.
+"""Play the demo (BUILD_LOG section 6) step by step, as a live walkthrough.
 
     python -m app.demo_run            # live: Claude for plain language and planning
     python -m app.demo_run --offline  # no model (code stand-in agents for planning)

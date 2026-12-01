@@ -1,4 +1,4 @@
-"""Figures for the final report and slides, drawn from the SAVED results in
+"""Figures for the final report, drawn from the SAVED results in
 goal_assistant/docs/eval/ (so every number is the measured one).
 
     python final_report/make_figures.py
